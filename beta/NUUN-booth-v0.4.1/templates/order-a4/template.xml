@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Template Name="Poland · Photo package · A4" Width="2480" Height="3508" Resolution="300" BackgroundColor="#FFFFFFFF">
+  <Elements>
+    <!-- Full-resolution Canva artwork, placed at the bottom and printed at 300 DPI on A4. -->
+    <Image Name="Full A4 artwork" ImagePath="layout-art.png" Left="0" Top="0" Width="2480" Height="3508" ZIndex="0" />
+    <!-- Three fresh 4×6-session shots; the paired Polish captions share the same original photo. -->
+    <Photo Name="Cześć + Czołem" PhotoNumber="4" Left="117" Top="78" Width="684" Height="798" ZIndex="1" />
+    <Photo Name="Dzień dobry + Co słychać" PhotoNumber="5" Left="896" Top="78" Width="684" Height="798" ZIndex="2" />
+    <Photo Name="Witam + Jak się masz" PhotoNumber="6" Left="1676" Top="78" Width="684" Height="798" ZIndex="3" />
+    <Photo Name="Czołem · matching copy" PhotoNumber="4" Left="117" Top="1166" Width="684" Height="798" ZIndex="4" />
+    <Photo Name="Co słychać · matching copy" PhotoNumber="5" Left="896" Top="1166" Width="684" Height="798" ZIndex="5" />
+    <Photo Name="Jak się masz · matching copy" PhotoNumber="6" Left="1676" Top="1166" Width="684" Height="798" ZIndex="6" />
+    <!-- One 3-shot strip session duplicated into the two horizontal strip areas; no rotation. -->
+    <Photo Name="Strip 1 · photo 1" PhotoNumber="1" Left="168" Top="2270" Width="492" Height="493" ZIndex="7" />
+    <Photo Name="Strip 1 · photo 2" PhotoNumber="2" Left="668" Top="2270" Width="492" Height="493" ZIndex="8" />
+    <Photo Name="Strip 1 · photo 3" PhotoNumber="3" Left="1170" Top="2270" Width="492" Height="493" ZIndex="9" />
+    <Photo Name="Strip 2 · photo 1" PhotoNumber="1" Left="168" Top="2893" Width="492" Height="493" ZIndex="10" />
+    <Photo Name="Strip 2 · photo 2" PhotoNumber="2" Left="668" Top="2893" Width="492" Height="493" ZIndex="11" />
+    <Photo Name="Strip 2 · photo 3" PhotoNumber="3" Left="1170" Top="2893" Width="492" Height="493" ZIndex="12" />
+  </Elements>
+</Template>

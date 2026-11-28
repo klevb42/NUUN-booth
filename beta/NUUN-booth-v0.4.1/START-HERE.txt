@@ -1,0 +1,11 @@
+NUUN BOOTH — QUICK START
+
+1. Install Node.js 24 and Git for Windows if you do not already have them.
+2. Extract this ZIP.
+3. Double-click Run-Open-Photo-Booth.bat. The first run downloads app components and may take a few minutes.
+4. Open Settings (Ctrl + ,), choose your A4 package layout, then under Camera choose the folder where tethering software saves each D3500 JPEG.
+5. For each booth prompt, the photographer presses the D3500 shutter. The booth waits for that new JPEG before moving to the next slot.
+
+Set the D3500 to JPEG Fine/Large. The folder workflow has not yet been tested with the actual camera; verify that tether software transfers a physically triggered shot to the selected folder before using it at the event. NEF/RAW files are not accepted in this workflow.
+
+Package flow: take three strip photos, then three new photos. The A4 layout repeats them into two strips and matching photo copies, then prints one sheet.
